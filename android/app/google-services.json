@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "774666950662",
+    "project_id": "auragrow-6332d",
+    "storage_bucket": "auragrow-6332d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774666950662:android:cc12ce23b5e2f458ac4b87",
+        "android_client_info": {
+          "package_name": "com.example.auragrow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "774666950662-jmb0396uqcb4qfp7r7e1tqs6bds3ndkh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.auragrow",
+            "certificate_hash": "6d4bc71609821ee45bce777f6d12b60c5402e4d2"
+          }
+        },
+        {
+          "client_id": "774666950662-3f260ts4i83d57s5t1va4h1s8a87e9lp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2Kw-ggGkZRaDXspOP_CS9MgOLgWAHes8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "774666950662-3f260ts4i83d57s5t1va4h1s8a87e9lp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
